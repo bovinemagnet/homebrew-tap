@@ -1,6 +1,6 @@
 cask "adocfoundry" do
-  version "0.16.0"
-  sha256 "9da8ef4eaa1cbb50b5248e2bd54ba96683238721bee19197517e69c96ea8fcce"
+  version "0.17.3"
+  sha256 "a8951f1b1a466944804fe8f7de83e0059879362fcc82f43b1ae796e4810dff63"
 
   url "https://github.com/bovinemagnet/AdocFoundry/releases/download/v#{version}/AdocFoundry-#{version}-macos-universal.dmg"
   name "AdocFoundry"

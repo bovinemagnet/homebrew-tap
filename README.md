@@ -7,6 +7,7 @@ This is the official Homebrew tap for tools released by [bovinemagnet](https://g
 | [graphqls-to-asciidoc](https://github.com/bovinemagnet/graphqls-to-asciidoc) | Formula | Converts GraphQL schema files to AsciiDoc documentation | Apache-2.0 |
 | [gossm](https://github.com/bovinemagnet/gossm) | Cask | CLI tool for managing AWS SSM sessions | GPL-3.0 |
 | [adocfoundry](https://github.com/bovinemagnet/AdocFoundry) | Cask | Native desktop editor for AsciiDoc and Antora documentation | Apache-2.0 |
+| [rusty-jira](https://github.com/bovinemagnet/rusty-jira) | Cask | Keyboard-first desktop client for Jira Cloud | Apache-2.0 |
 
 ## Adding the Tap
 
@@ -139,6 +140,28 @@ adocfoundry-cli check path/to/docs
 - **Issues**: [GitHub Issues](https://github.com/bovinemagnet/AdocFoundry/issues)
 - **Releases**: [GitHub Releases](https://github.com/bovinemagnet/AdocFoundry/releases)
 
+## rusty-jira
+
+A fast, keyboard-first native desktop client for Jira Cloud: projects, issues, search and editing without the browser. The cask installs Rusty Jira.app (macOS 13 or later, Apple silicon).
+
+### Installation
+
+```bash
+# After adding the tap
+brew install --cask rusty-jira
+
+# Or as a one-liner
+brew install --cask bovinemagnet/tap/rusty-jira
+```
+
+`brew uninstall --cask --zap rusty-jira` also removes the local cache. The API token stays in the keychain until you sign out in the app.
+
+### Links
+
+- **Main Repository**: [bovinemagnet/rusty-jira](https://github.com/bovinemagnet/rusty-jira)
+- **Issues**: [GitHub Issues](https://github.com/bovinemagnet/rusty-jira/issues)
+- **Releases**: [GitHub Releases](https://github.com/bovinemagnet/rusty-jira/releases)
+
 ## Support
 
 For issues, feature requests, or questions, please use the issue tracker of the relevant main repository linked above.
@@ -149,4 +172,4 @@ Contributions are welcome! Please see the relevant main repository for contribut
 
 ## Licence
 
-Each tool is licensed under its own terms: graphqls-to-asciidoc under the [Apache-2.0 License](https://github.com/bovinemagnet/graphqls-to-asciidoc/blob/main/LICENSE), gossm under the [GPL-3.0 License](https://github.com/bovinemagnet/gossm/blob/main/LICENSE), and AdocFoundry under the [Apache-2.0 License](https://github.com/bovinemagnet/AdocFoundry/blob/main/LICENSE).
+Each tool is licensed under its own terms: graphqls-to-asciidoc under the [Apache-2.0 License](https://github.com/bovinemagnet/graphqls-to-asciidoc/blob/main/LICENSE), gossm under the [GPL-3.0 License](https://github.com/bovinemagnet/gossm/blob/main/LICENSE), AdocFoundry under the [Apache-2.0 License](https://github.com/bovinemagnet/AdocFoundry/blob/main/LICENSE), and Rusty Jira under the [Apache-2.0 License](https://github.com/bovinemagnet/rusty-jira/blob/main/LICENSE).
